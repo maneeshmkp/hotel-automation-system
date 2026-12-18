@@ -1,0 +1,25 @@
+{
+  "name": "hotel-automation",
+  "version": "1.0.0",
+  "description": "Automated hotel operations for the Azzurro Hotels assessment API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "nodemon": "^3.1.14",
+    "vitest": "^3.2.4"
+  }
+}

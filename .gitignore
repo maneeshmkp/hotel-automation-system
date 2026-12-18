@@ -1,0 +1,13 @@
+.env
+node_modules
+coverage
+*.out
+*.err
+.DS_Store
+start-smoke.out
+start-smoke.err
+
+node_modules/
+.env
+.env.*
+!.env.example
